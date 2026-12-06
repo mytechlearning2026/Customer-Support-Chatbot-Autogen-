@@ -1,0 +1,136 @@
+{
+    "Priya": [
+        {
+            "role": "user",
+            "message": "I need brass kumkum boxes"
+        }
+    ],
+    "rajkanna": [
+        {
+            "role": "user",
+            "message": "Hello! Welcome me to AR FASHIONS & GIFTS."
+        },
+        {
+            "role": "assistant",
+            "message": "Hello Rajkanna! Welcome to AR FASHIONS & GIFTS. We're delighted to have you here. How can we assist you today?"
+        },
+        {
+            "role": "user",
+            "message": "Tell me about your kumkum boxes."
+        },
+        {
+            "role": "assistant",
+            "message": "Hello Rajkanna! Our kumkum boxes are beautifully handcrafted from brass, combining tradition with elegance. For current prices and availability, please feel free to contact our store directly. We're here to help with any further questions you may have. Thank you for choosing AR FASHIONS & GIFTS."
+        },
+        {
+            "role": "user",
+            "message": "What are your shipping policies?"
+        },
+        {
+            "role": "assistant",
+            "message": "Hello Rajkanna! Our shipping charges depend on the destination, as well as the weight and dimensions of the package. To get the exact shipping cost for your order, please feel free to contact our store directly before making the payment. We're here to assist you with any other questions you may have. Thank you for choosing AR FASHIONS & GIFTS."
+        },
+        {
+            "role": "user",
+            "message": "Tell me about AR FASHIONS & GIFTS."
+        },
+        {
+            "role": "assistant",
+            "message": "Hello Rajkanna! AR FASHIONS & GIFTS is dedicated to providing beautifully crafted fashion accessories and unique gift items that combine traditional charm with modern elegance. We strive to offer high-quality products that cater to a variety of styles and special occasions. If you'd like, I can assist you with any specific product details, pricing, or shipping information. Please feel free to ask if you have any more questions. Thank you for choosing AR FASHIONS & GIFTS."
+        }
+    ],
+    "Customer": [
+        {
+            "role": "user",
+            "message": "What are your shipping policies?"
+        },
+        {
+            "role": "assistant",
+            "message": "Dear Customer,\n\nThank you for reaching out to AR FASHIONS & GIFTS. Our shipping charges depend on the destination, as well as the weight and dimensions of your package. To provide you with accurate shipping costs, please contact us with your order details before making any payment.\n\nIf you have any other questions, feel free to ask!\n\nBest regards,  \nAR FASHIONS & GIFTS Support Team"
+        },
+        {
+            "role": "user",
+            "message": "Tell me the product details available in AR FASHIONS & GIFTS.\nAlso provide the MOQ information."
+        },
+        {
+            "role": "assistant",
+            "message": "Dear Customer,\n\nThank you for your inquiry. At AR FASHIONS & GIFTS, we offer brass and handcrafted kumkum boxes. For detailed information on pricing, availability, and Minimum Order Quantity (MOQ), please contact our store directly, and we will be happy to assist you.\n\nIf you have any other questions, feel free to ask!\n\nBest regards,  \nAR FASHIONS & GIFTS Support Team"
+        },
+        {
+            "role": "user",
+            "message": "What was my previous question about shipping?"
+        },
+        {
+            "role": "assistant",
+            "message": "Dear Customer,\n\nTo recap, your previous question about shipping was: \"What are your shipping policies?\"  \nI explained that our shipping charges depend on the destination, as well as the weight and dimensions of your package. For accurate shipping costs, please provide us with your order details before making any payment.\n\nIf you have more questions or need further assistance, feel free to reach out!\n\nBest regards,  \nAR FASHIONS & GIFTS Support Team"
+        },
+        {
+            "role": "user",
+            "message": "Hello, how are you?"
+        },
+        {
+            "role": "user",
+            "message": "Hello, how are you?"
+        },
+        {
+            "role": "user",
+            "message": "Tell me about your kumkum boxes."
+        },
+        {
+            "role": "user",
+            "message": "What are your shipping policies?"
+        },
+        {
+            "role": "user",
+            "message": "Hello, how are you?"
+        },
+        {
+            "role": "user",
+            "message": "Hello, how are you?"
+        },
+        {
+            "role": "assistant",
+            "message": "Dear Customer,\n\nThank you for your kind greeting! I am doing well and hope the same for you. How may I assist you today? If you have any questions about our products or services, please feel free to ask.\n\nBest regards,  \nAR FASHIONS & GIFTS Support Team"
+        },
+        {
+            "role": "user",
+            "message": "Tell me about your kumkum boxes."
+        },
+        {
+            "role": "assistant",
+            "message": "Dear Customer,\n\nThank you for your interest in our kumkum boxes. We offer beautiful brass and handcrafted kumkum boxes that are perfect for your needs. For current prices and availability, please contact our store directly, and we will be happy to assist you.\n\nIf you have any other questions, feel free to ask!\n\nBest regards,  \nAR FASHIONS & GIFTS Support Team"
+        },
+        {
+            "role": "user",
+            "message": "What are your shipping policies?"
+        },
+        {
+            "role": "assistant",
+            "message": "Dear Customer,\n\nThank you for your inquiry about our shipping policies. Shipping charges depend on the destination, package weight, and dimensions. To get the exact shipping cost, please confirm with our store before making your payment.\n\nIf you have any other questions or need further assistance, please feel free to ask.\n\nBest regards,  \nAR FASHIONS & GIFTS Support Team"
+        },
+        {
+            "role": "user",
+            "message": "What products are available at AR FASHIONS & GIFTS?"
+        },
+        {
+            "role": "assistant",
+            "message": "Dear Customer,\n\nThank you for your interest in AR FASHIONS & GIFTS. Currently, we offer brass and handcrafted kumkum boxes. For information about other products, prices, or availability, please contact our store directly. We are happy to assist you with any specific requests you may have.\n\nIf you have any further questions, please feel free to ask.\n\nBest regards,  \nAR FASHIONS & GIFTS Support Team"
+        },
+        {
+            "role": "user",
+            "message": "What is your minimum order quantity?"
+        },
+        {
+            "role": "assistant",
+            "message": "Dear Customer,\n\nThank you for your question regarding the minimum order quantity. At AR FASHIONS & GIFTS, minimum order quantities may vary depending on the product category. For specific details about your desired items, please contact our store directly, and we will be happy to assist you.\n\nIf you need any further assistance, feel free to reach out.\n\nBest regards,  \nAR FASHIONS & GIFTS Support Team"
+        },
+        {
+            "role": "user",
+            "message": "Tell me about AR FASHIONS & GIFTS and its services."
+        },
+        {
+            "role": "assistant",
+            "message": "Dear Customer,\n\nThank you for your interest in AR FASHIONS & GIFTS. We specialize in offering beautiful brass and handcrafted kumkum boxes, carefully crafted to meet your needs. Our focus is on delivering high-quality products along with excellent customer service to ensure your satisfaction.\n\nIf you have any questions about our products, order policies, or shipping details, please feel free to reach out. We are here to help and make your shopping experience enjoyable.\n\nBest regards,  \nAR FASHIONS & GIFTS Support Team"
+        }
+    ]
+}
